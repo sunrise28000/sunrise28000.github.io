@@ -77,21 +77,39 @@
     font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
   }
   .card h2{font-size:21px;line-height:1.45;margin-bottom:8px}
-  .card p{font-size:14px;color:var(--muted);flex:1}
-  .card a.btn{
-    margin-top:18px;
-    display:inline-block;
-    text-align:center;
-    background:var(--bg);
-    color:#f7ead2;
-    text-decoration:none;
-    padding:11px 18px;
-    border-radius:8px;
-    font-size:14px;
+  .card p{font-size:14px;color:var(--muted)}
+  .issues-title{
+    margin-top:16px;
+    font-size:12px;
+    letter-spacing:.12em;
+    color:var(--muted);
     font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
-    letter-spacing:.05em;
   }
-  .card a.btn:hover{background:var(--accent)}
+  ul.issues{
+    list-style:none;
+    margin-top:6px;
+  }
+  ul.issues li{
+    border-top:1px dashed var(--line);
+    padding:7px 2px;
+    font-size:14px;
+  }
+  ul.issues li:first-child{border-top:none}
+  ul.issues a{
+    color:var(--accent);
+    text-decoration:none;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+  }
+  ul.issues a:hover{text-decoration:underline}
+  ul.issues .new{
+    background:var(--accent2);
+    color:#3a2a00;
+    font-size:11px;
+    border-radius:4px;
+    padding:1px 6px;
+    margin-left:8px;
+    vertical-align:1px;
+  }
   .special{
     margin-top:44px;
     background:var(--card);
@@ -127,7 +145,7 @@
   <header>
     <div class="kicker">Weekly Wine Pages</div>
     <h1>ワイン週刊ページ</h1>
-    <p>世界のワインの話題を、毎週3つの切り口でお届けします。<br>各ページは毎週新しい号が追加されていきます。</p>
+    <p>世界のワインの話題を、毎週3つの切り口でお届けします。<br>各シリーズは毎週新しい号が追加されていきます。</p>
   </header>
 
   <main class="cards">
@@ -137,7 +155,11 @@
         <span class="badge">毎週火曜 21時 更新</span>
         <h2>Wine Berserkers 今週のホットトピック</h2>
         <p>世界最大級のワイン掲示板 Wine Berserkers で、その週に最も盛り上がったスレッドをピックアップ。愛好家たちの生の議論や評価が分かります。</p>
-        <a class="btn" href="https://sunrise28000.github.io/wine-berserkers-topics/">ページを開く</a>
+        <div class="issues-title">各号（新しい順）</div>
+        <ul class="issues">
+          <!-- ISSUES-BERSERKERS -->
+          <li><a href="https://sunrise28000.github.io/wine-berserkers-topics/">2026-11-26号</a></li>
+        </ul>
       </div>
     </article>
 
@@ -147,7 +169,11 @@
         <span class="badge">毎週木曜 21時 更新</span>
         <h2>SNS 今週のワイン・ホットトピック</h2>
         <p>Instagram、Threads、Facebook、X などSNSで話題になったワインの投稿やテーマを、海外と日本の両方から集めました。</p>
-        <a class="btn" href="https://sunrise28000.github.io/wine-sns-topics/">ページを開く</a>
+        <div class="issues-title">各号（新しい順）</div>
+        <ul class="issues">
+          <!-- ISSUES-SNS -->
+          <li><a href="https://sunrise28000.github.io/wine-sns-topics/">2026-11-26号</a></li>
+        </ul>
       </div>
     </article>
 
@@ -157,7 +183,11 @@
         <span class="badge">毎週日曜 21時 更新</span>
         <h2>世界のワイン 今週の注目ニュース</h2>
         <p>ワイン専門メディアの報道から、北米・ヨーロッパ・オセアニア・南米・南アフリカの注目ニュースを地域別にまとめました。</p>
-        <a class="btn" href="https://sunrise28000.github.io/wine-news-global/">ページを開く</a>
+        <div class="issues-title">各号（新しい順）</div>
+        <ul class="issues">
+          <!-- ISSUES-NEWS -->
+          <li><a href="https://sunrise28000.github.io/wine-news-global/">2026-11-26号</a></li>
+        </ul>
       </div>
     </article>
   </main>
