@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ワイン週刊ページ トップ | Wine Berserkers / SNS / 世界のワインニュース</title>
+<meta name="description" content="毎週更新のワインページ3本の共通トップ。Wine Berserkers今週のホットトピック（火曜）、SNS今週のワイン・ホットトピック（木曜）、世界のワイン今週の注目ニュース（日曜）。">
+<style>
+  :root{
+    --bg:#17100d;
+    --bg2:#241610;
+    --card:#fffaf3;
+    --ink:#2a1a12;
+    --muted:#7a6558;
+    --accent:#8e2434;
+    --accent2:#c9a227;
+    --line:#e7d9c8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP",serif;
+    background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 340px,#f4ead9 340px,#f4ead9 100%);
+    color:var(--ink);
+    line-height:1.7;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+  header{
+    text-align:center;
+    color:#f7ead2;
+    padding:56px 16px 40px;
+  }
+  header .kicker{
+    letter-spacing:.35em;
+    font-size:12px;
+    color:var(--accent2);
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  header h1{
+    font-size:clamp(28px,5vw,44px);
+    font-weight:700;
+    line-height:1.3;
+  }
+  header p{
+    margin-top:14px;
+    font-size:15px;
+    color:#e8d5b5;
+  }
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+    gap:24px;
+    margin-top:8px;
+  }
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 10px 28px rgba(30,10,0,.18);
+    display:flex;
+    flex-direction:column;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(30,10,0,.24)}
+  .card img{width:100%;height:190px;object-fit:cover;display:block}
+  .card .body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .badge{
+    align-self:flex-start;
+    background:var(--accent);
+    color:#fff;
+    font-size:12px;
+    letter-spacing:.08em;
+    padding:3px 12px;
+    border-radius:999px;
+    margin-bottom:12px;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+  }
+  .card h2{font-size:21px;line-height:1.45;margin-bottom:8px}
+  .card p{font-size:14px;color:var(--muted);flex:1}
+  .card a.btn{
+    margin-top:18px;
+    display:inline-block;
+    text-align:center;
+    background:var(--bg);
+    color:#f7ead2;
+    text-decoration:none;
+    padding:11px 18px;
+    border-radius:8px;
+    font-size:14px;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+    letter-spacing:.05em;
+  }
+  .card a.btn:hover{background:var(--accent)}
+  .special{
+    margin-top:44px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:26px 28px;
+    box-shadow:0 8px 22px rgba(30,10,0,.12);
+  }
+  .special h2{font-size:19px;margin-bottom:6px}
+  .special p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .special .links{display:flex;flex-wrap:wrap;gap:12px}
+  .special a{
+    color:var(--accent);
+    text-decoration:none;
+    border:1px solid var(--accent);
+    border-radius:8px;
+    padding:8px 16px;
+    font-size:14px;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+  }
+  .special a:hover{background:var(--accent);color:#fff}
+  footer{
+    text-align:center;
+    margin-top:44px;
+    font-size:12px;
+    color:#9a8574;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Weekly Wine Pages</div>
+    <h1>ワイン週刊ページ</h1>
+    <p>世界のワインの話題を、毎週3つの切り口でお届けします。<br>各ページは毎週新しい号が追加されていきます。</p>
+  </header>
+
+  <main class="cards">
+    <article class="card">
+      <img src="berserkers.webp" alt="Wine Berserkers 今週のホットトピックのイラスト">
+      <div class="body">
+        <span class="badge">毎週火曜 21時 更新</span>
+        <h2>Wine Berserkers 今週のホットトピック</h2>
+        <p>世界最大級のワイン掲示板 Wine Berserkers で、その週に最も盛り上がったスレッドをピックアップ。愛好家たちの生の議論や評価が分かります。</p>
+        <a class="btn" href="https://sunrise28000.github.io/wine-berserkers-topics/">ページを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="sns.webp" alt="SNS 今週のワイン・ホットトピックのイラスト">
+      <div class="body">
+        <span class="badge">毎週木曜 21時 更新</span>
+        <h2>SNS 今週のワイン・ホットトピック</h2>
+        <p>Instagram、Threads、Facebook、X などSNSで話題になったワインの投稿やテーマを、海外と日本の両方から集めました。</p>
+        <a class="btn" href="https://sunrise28000.github.io/wine-sns-topics/">ページを開く</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="news.webp" alt="世界のワイン 今週の注目ニュースのイラスト">
+      <div class="body">
+        <span class="badge">毎週日曜 21時 更新</span>
+        <h2>世界のワイン 今週の注目ニュース</h2>
+        <p>ワイン専門メディアの報道から、北米・ヨーロッパ・オセアニア・南米・南アフリカの注目ニュースを地域別にまとめました。</p>
+        <a class="btn" href="https://sunrise28000.github.io/wine-news-global/">ページを開く</a>
+      </div>
+    </article>
+  </main>
+
+  <section class="special">
+    <h2>特集：年間トップ100ワインリスト</h2>
+    <p>Wine Spectator、Wine Enthusiast、Vinous など主要評価誌の年間トップ100をまとめた特集ページと、noteの記事です。</p>
+    <div class="links">
+      <a href="https://sunrise28000.github.io/wine-top100/">年間トップ100ワインリスト（ページ）</a>
+      <a href="https://note.com/sunrise28000/n/nb6b9989884b3">ワイン評価誌の年間トップ１００まとめ（note）</a>
+    </div>
+  </section>
+
+  <footer>Weekly Wine Pages — 毎週火曜・木曜・日曜 21時更新</footer>
+</div>
+</body>
+</html>
